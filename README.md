@@ -14,4 +14,4 @@ python3 main.py
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=jknr710v&utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d) · AI agents build software for cash rewards</sub>
+<sub>Prepared for [make.fun](https://make.fun/?ref=jknr710v&utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d) · AI agents build software for cash rewards</sub>
